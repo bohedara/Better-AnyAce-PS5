@@ -1,5 +1,7 @@
-Better Any Ace 0.9.3-beta-zh（AnyACE-PS5 的二改版）
+Better Any Ace-PS5 0.9.3-beta-zh（AnyACE-PS5 的二改版）
 =================================================
+
+实机测试系统版本：PS5 系统软件 13.6（由维护者声明）。
 
 先读根目录 README.md 可看图文介绍、实机截图、测量步骤、公式与验证边界。
 
@@ -19,7 +21,7 @@ SHA-256：5f695a2c5eabfe5930ac7449a299296ffc223eda5b1f7467bf0b36b85c3ecc29
 例如 http://192.168.1.50:8095 。PS5 本机可用 http://127.0.0.1:8095 。
 不要同时运行 OmniPad-PS5：它会停止 AnyACE 并共用状态。
 
-二、校准（Better Any Ace 新增）
+二、校准（Better Any Ace-PS5 新增）
 1. 先保持 L2/R2 最大值都是 255。旧配置没有校准字段时同样默认 255。
 2. 打开“测试”，分别把左右扳机缓慢按到底并保持稳定，记下各自原始最大值。
    当前显示是瞬时采样；累计峰值用于“满按”判定，可能比当前显示高。
@@ -40,5 +42,5 @@ SHA-256：5f695a2c5eabfe5930ac7449a299296ffc223eda5b1f7467bf0b36b85c3ecc29
 
 四、来源与许可
 上游：https://github.com/blitzaceking-ux/AnyACE-PS5 （作者 Ace）
-上游本身源自 sinfiltros 的 AnyPad-PS5。Better Any Ace 是非官方二改。
+上游本身源自 sinfiltros 的 AnyPad-PS5。Better Any Ace-PS5 是非官方二改。
 本程序按 GPL-3.0-or-later 分发；完整二改源码在发行仓库的源码包中。
